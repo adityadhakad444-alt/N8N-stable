@@ -1,0 +1,15 @@
+{
+  "name": "n8n-clean-on-render",
+  "version": "1.0.0",
+  "description": "Super stable and lightweight n8n deployment on Render free tier",
+  "main": "index.js",
+  "scripts": {
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "1.64.3"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
